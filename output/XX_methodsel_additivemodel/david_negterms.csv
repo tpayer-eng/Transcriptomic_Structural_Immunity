@@ -1,0 +1,6 @@
+"Cluster","enrichment_score","Category","term","Count","fold_enrichment","Benjamini"
+2,7.61,"GOTERM_BP_DIRECT","blood coagulation",18,6.92,1.5e-06
+3,5.61,"KEGG_PATHWAY","Chemical carcinogenesis - DNA adducts",15,8.39,1.36e-07
+4,5,"GOTERM_BP_DIRECT","retinol metabolic process",8,7.36,0.0196
+5,4.69,"GOTERM_BP_DIRECT","positive regulation of lipid metabolic process",5,15.18,0.0345
+8,3.29,"KEGG_PATHWAY","African trypanosomiasis",8,5.96,0.00816

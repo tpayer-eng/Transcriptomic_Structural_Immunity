@@ -1,0 +1,10 @@
+contrast method n_DE up down n_DE_bonf
+brain_LCMV_vs_healthy DESeq2 829 405 424 193
+brain_LCMV_vs_healthy edgeR 295 293 2 6
+brain_LCMV_vs_healthy limma-voom 885 510 375 42
+interaction DESeq2 4295 755 3540 750
+interaction edgeR 2609 302 2307 3
+interaction limma-voom 2553 442 2111 17
+liver_LCMV_vs_healthy DESeq2 5931 4572 1359 1531
+liver_LCMV_vs_healthy edgeR 6442 5689 753 11
+liver_LCMV_vs_healthy limma-voom 4134 3915 219 127

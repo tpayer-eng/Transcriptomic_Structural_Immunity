@@ -1,0 +1,6 @@
+"Cluster","enrichment_score","Category","term","Count","fold_enrichment","Benjamini"
+3,7.31,"GOTERM_BP_DIRECT","cell division",102,1.72,5e-05
+4,6.29,"GOTERM_BP_DIRECT","DNA repair",96,1.82,1.14e-05
+6,5.33,"GOTERM_BP_DIRECT","DNA replication",40,2.22,0.000661
+8,4.36,"GOTERM_BP_DIRECT","innate immune response",105,1.49,0.0067
+9,2.8,"GOTERM_BP_DIRECT","positive regulation of chromosome segregation",12,5.05,0.000661

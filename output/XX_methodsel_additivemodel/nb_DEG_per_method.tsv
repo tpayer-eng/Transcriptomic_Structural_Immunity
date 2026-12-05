@@ -1,0 +1,7 @@
+effect	method	n_DE	up	down
+infection	DESeq2	3450	2863	587
+infection	edgeR	766	627	139
+infection	limma-voom	256	248	8
+organ	DESeq2	5589	750	4839
+organ	edgeR	16570	151	16419
+organ	limma-voom	3880	1035	2845

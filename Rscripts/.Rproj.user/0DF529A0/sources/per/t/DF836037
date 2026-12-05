@@ -1,0 +1,28 @@
+{
+    "id": "DF836037",
+    "path": "~/Academia/Master/Bioinformatics/Systems_Genomics/project/Rscripts/XX_methodsel_additivemodel.R",
+    "project_path": "XX_methodsel_additivemodel.R",
+    "type": "r_source",
+    "hash": "393570055",
+    "contents": "",
+    "dirty": false,
+    "created": 1796301615785.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "240,0",
+        "scrollLine": "221",
+        "docOutlineVisible": "1"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796317740,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796317740887,
+    "read_only": false,
+    "read_only_alternatives": []
+}
